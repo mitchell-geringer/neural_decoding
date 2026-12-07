@@ -4,6 +4,8 @@ This project examines whether neural firing rates and experimental conditions ca
 
 The notebook explores the data and compares logistic regression with a multilayer perceptron. It evaluates performance overall and separately before and after 200 ms, when choice-related neural activity becomes more distinguishable.
 
+## Video: [Neural Decoding Video](https://docs.google.com/videos/d/14kfFGk_bYhFPzj51B0R2BjojN12VtP4h8EU9qJN_oFQ/play?usp=sharing)
+
 ## Run
 
 Install the dependencies:
