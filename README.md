@@ -1,4 +1,4 @@
-# Neural Encoding and Decoding
+# Neural Decoding
 
 This project examines whether neural firing rates and experimental conditions can predict a rhesus macaque's choice between two targets (T1 or T2). It uses Seaborn's `dots` dataset, focusing on stimulus-aligned (`dots`) observations.
 
